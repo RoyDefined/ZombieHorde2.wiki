@@ -1,7 +1,3 @@
-
-
-# Logger
-
 The logger provides a consistent way to write messages during gameplay or development.
 Logging is grouped in a set of functions which allow logging with a specific severity, and a set of functions to target specific players or groups of players.
 

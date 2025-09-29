@@ -1,9 +1,6 @@
-
-# ZHMODDEF -> Radio
-
 The `ZHMODDEF` lump allows for defining radio music for Zombie Horde 2. The radio music defined in this category can be used by players that own the radio found on various maps.
 
-The radio's behaviour is further explained [here](Radio).
+The radio's behaviour is further explained [here](mechanics-weapons-radio).
 
 
 ## Syntax

@@ -1,18 +1,25 @@
+# Resources
+* [Devbuilds](resources-devbuilds)
 
-## Game
-* [Resists](Resists)
-* [Events](Events)
+# Tutorials
+* [Migrating legacy maps](tutorials-migrating_legacy_maps)
 
-## Weapons
-* [Radio](Radio)
+# Mechanics
 
-## Custom lumps
-* [LOGDEF](Logdef)
-* [ZHMAPDEF](ZHMapdef)
-* [ZHMODDEF](ZHModdef)
+### Weapons
+* [Radio](mechanics-weapons-radio)
 
-## Library
-* [Logger](Logger)
+# API
 
-## Compatibility
-* [Migrating legacy maps](Migrating-legacy-maps)
+### Core
+* [Resists](api-core-resists)
+* [Events](api-core-events)
+
+### Library
+* [Logger](api-library-logger)
+
+### Custom lumps
+* [LOGDEF](api-custom_lumps-logdef)
+* [ZHMAPDEF](api-custom_lumps-zhmapdef)
+* [ZHMODDEF](api-custom_lumps-zhmoddef)
+

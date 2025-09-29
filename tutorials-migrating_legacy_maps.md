@@ -1,4 +1,3 @@
-# Migrating legacy maps
 Documented is steps on migrating old maps from Zombie Horde 1 into Zombie Horde 2 as legacy maps.
 
 ## 1. Gamemode migration
@@ -16,7 +15,7 @@ Map ZE01
 }
 ```
 
-More information about this lump can be found [here](ZHMapdef).
+More information about this lump can be found [here](api-custom_lumps-zhmapdef).
 
 ## 2. Texture migration
 Zombie Horde 2 has not modified any textures and your map should largely not change. However, there are a handful of textures that were erroneously part of Zombie Horde 1, which have been removed. If you have been affected by this change, please Change these textures.

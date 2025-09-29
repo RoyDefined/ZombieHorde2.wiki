@@ -1,7 +1,3 @@
-
-
-# ZHMAPDEF lump
-
 The `ZHMAPDEF` lump is a custom definition file used by Zombie Horde 2 to describe map-specific configuration.  
 It allows you to define multiple different properties for your map in a lump rather than using ACS.
 
@@ -45,11 +41,11 @@ When making a new map, `GameMode` is **required**.
 
 ### Events
 Events allow defining script hooks that must be invoked when that event triggers. It allows very easy implementations based on events happening on the map, when required.
-A full list of all events can be found [here](Events).
+A full list of all events can be found [here](api-core-events).
 The EventName must be one of these events, and the ScriptName must be a valid script name.
 
 ### Resists
-Resists allow defining resists commonly used in escape maps. More information about resists can be found [here](Resists). This includes explanation on writing resists and calling resists.
+Resists allow defining resists commonly used in escape maps. More information about resists can be found [here](api-core-resists). This includes explanation on writing resists and calling resists.
 -   `Length`: Duration of the resist in seconds.
 -   `TopReasonLabel`: The message that is displayed at the top. Commonly used for the main resist reason.
 -   `TimeReasonLabel`: The message that is displayed at the bottom. Commonly used to display the time.

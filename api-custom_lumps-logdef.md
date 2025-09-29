@@ -1,8 +1,6 @@
-
-# Logdef lump
 The logdef lump is a custom mod lump. The purpose of the lump is managing logging severities in the application, and it allows the ability to suppress lower severity warnings. This suppression is possible on a global level, or per "log source". A log source in this instance is passed into the logger as a message is being written.
 
-Information about the logger can be found [here](Logger).
+Information about the logger can be found [here](api-library-logger).
 
 ## Syntax:
 ```

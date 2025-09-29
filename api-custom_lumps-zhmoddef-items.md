@@ -1,6 +1,3 @@
-
-# ZHMODDEF -> Items
-
 The `ZHMODDEF` lump allows for defining metadata for items specific to Zombie Horde 2. In this category you define numerous different properties that define how the mod makes use of items.
 
 
