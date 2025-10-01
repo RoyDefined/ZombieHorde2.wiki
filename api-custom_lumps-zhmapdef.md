@@ -43,8 +43,7 @@ When making a new map, `GameMode` is **required**.
 
 ### Events
 Events allow defining script hooks that must be invoked when that event triggers. It allows very easy implementations based on events happening on the map, when required.
-A full list of all events can be found [here](api-core-events).
-The EventName must be one of these events, and the ScriptName must be a valid script name.
+A full list of all events and the use of the eventbus can be found [here](api-core-eventbus).
 
 ### Resists
 Resists allow defining resists commonly used in escape maps. More information about resists can be found [here](api-core-resists). This includes explanation on writing resists and calling resists.

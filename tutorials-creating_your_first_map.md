@@ -16,13 +16,17 @@ A handful of tools must be downloaded for you to make a map.
 ## Map Creation
 
 1. Open Ultimate Doom Builder and create a new map.
-  - Format: **Hexen** or **UDMF** (UDMF is recommended as it is the most modern, feature-rich format).
+    - Format: **Hexen** or **UDMF** (UDMF is recommended as it is the most modern, feature-rich format).
 2. Add the resources as specified on the [devbuilds](resources-devbuilds) page.
-  - The test maps are not required, and you can skip those.
+    - The test maps are not required, and you can skip those.
+3. The script type is required to be `BCS (zt-bcc)`.
+    - Any other script type is unsupported.
+    - This script type is used by Zombie Horde 2, and extends the existing ACS language.
+    - For more information, see the [BCC wiki](https://github.com/zeta-group/zt-bcc/wiki).
 4. Give your map a lump name.
-  - Generally Zombie Horde maps get prefixed with `ZE` for escape maps, and `ZM` for survival maps. See below for explanation on what game modes the mod implements.
-  - Make sure the lump name does not interfere with existing maps.
-  - Not sure what lump name to give your map, or if the lump is taken? This can always be modified later.
+    - Generally Zombie Horde maps get prefixed with `ZE` for escape maps, and `ZM` for survival maps. See below for explanation on what game modes the mod implements.
+    - Make sure the lump name does not interfere with existing maps.
+    - Not sure what lump name to give your map, or if the lump is taken? This can always be modified later.
 
 ## Escape vs Survival Maps
 The mod implements two game modes that can be played. The mod does not explicitly require you to use these game modes, and you can implement your own. However, maps are generally expected to use these game modes. This behaviour might change in the future.
@@ -63,7 +67,7 @@ Map <MapName>
 }
 ```
 
-- Each map requires 64 player spawns. Make sure your map has these to avoid [telefragging](https://doom.fandom.com/wiki/Telefrag).
+- Each map requires 64 player spawns. Make sure your map has these to avoid [telefragging](https://doom.fandom.com/wiki/Telefrag). To easily add 64 player spawns you can use an existing [prefab](resources-prefabs) which can be inserted using Ultimate Doom Builder.
 
 ## Finalizing your map
 - Best way to provide your map:

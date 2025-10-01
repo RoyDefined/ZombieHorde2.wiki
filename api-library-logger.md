@@ -29,7 +29,7 @@ Logger::LogTo("You are the last human.", playerId);
 
 ## Configuring severity
 
-Logging can be configured from the [LOGDEF](Logdef), which allows you to configure the global log level, or log levels specific to log sources.
+Logging can be configured from the [LOGDEF](api-custom_lumps-logdef), which allows you to configure the global log level, or log levels specific to log sources.
 
 There are two cvars available which you can use to set a hard default on the log level used.
 Note that these will always overrite the default levels when set.

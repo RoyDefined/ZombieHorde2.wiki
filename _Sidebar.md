@@ -1,31 +1,40 @@
 # Resources
-* [Devbuilds](resources-devbuilds)
+- [Devbuilds](resources-devbuilds)
+- [Prefabs](resources-prefabs)
 
 # Tutorials
-* [Creating your first map](tutorials-creating_your_first_map)
-* [Migrating legacy maps](tutorials-migrating_legacy_maps)
+- [Creating your first map](tutorials-creating_your_first_map)
+- [Migrating legacy maps](tutorials-migrating_legacy_maps)
 
 # Mechanics
 
 ### Weapons
-* [Radio](mechanics-weapons-radio)
+- [Radio](mechanics-weapons-radio)
 
 ### Gamemode
-* [Initial zombie spawn spots](mechanics-gamemode-initial_zombie_spawn_spots)
-* [Zombie teleport spots](mechanics-gamemode-zombie_teleport_spots)
+- [Initial zombie spawn spots](mechanics-gamemode-initial_zombie_spawn_spots)
+- [Zombie teleport spots](mechanics-gamemode-zombie_teleport_spots)
 
 # API
 
 ### Core
-* [Events](api-core-events)
-* [Resists](api-core-resists)
-* [Safety](api-core-safety)
+- [End game](api-core-endgame)
+- [Eventbus](api-core-eventbus)
+- [Resists](api-core-resists)
+- [Safety](api-core-safety)
 
 ### Library
-* [Logger](api-library-logger)
+- [Logger](api-library-logger)
 
 ### Custom lumps
-* [LOGDEF](api-custom_lumps-logdef)
-* [ZHMAPDEF](api-custom_lumps-zhmapdef)
-* [ZHMODDEF](api-custom_lumps-zhmoddef)
+- [LOGDEF](api-custom_lumps-logdef)
+- [ZHMAPDEF](api-custom_lumps-zhmapdef)
+- [ZHMODDEF](api-custom_lumps-zhmoddef)
+  - [Client settings](api-custom_lumps-zhmoddef-client_settings)
+  - [Items](api-custom_lumps-zhmoddef-items)
+  - [Powers](api-custom_lumps-zhmoddef-powers)
+  - [Radio](api-custom_lumps-zhmoddef-radio)
+  - [Rewards](api-custom_lumps-zhmoddef-rewards)
+  - [Tips](api-custom_lumps-zhmoddef-tips)
+
 
