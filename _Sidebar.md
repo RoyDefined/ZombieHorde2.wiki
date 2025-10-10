@@ -1,6 +1,7 @@
 # Resources
 - [Devbuilds](resources-devbuilds)
 - [Prefabs](resources-prefabs)
+- [Maps and music](resources-maps_and_music)
 
 # Tutorials
 - [Creating your first map](tutorials-creating_your_first_map)
