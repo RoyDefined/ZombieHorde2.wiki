@@ -14,10 +14,10 @@ By registering callbacks to predefined event keys, you can extend or customize t
 
 You can hook into events in two ways:
 
-### 1. ZMMODDEF lump (recommended)
-The [ZMMODDEF page](api-custom_lumps-zhmoddef) explains the usage of the Events category where you can define event hooks declaratively.
+### 1. ZMMAPDEF lump (recommended)
+The [ZMMAPDEF page](api-custom_lumps-zhmapdef) explains the usage of the Events category where you can define event hooks declaratively.
 
-Some pages in the wiki (for example [resists](api-core-resists)) include practical examples of using `ZMMODDEF` to define event behavior.
+Some pages in the wiki (for example [resists](api-core-resists)) include practical examples of using `ZMMAPDEF` to define event behavior.
 
 This is the recommended way of registering events as it provides clarity what events the map makes use of. 
 
