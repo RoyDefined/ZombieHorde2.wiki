@@ -31,16 +31,13 @@ Logger::LogTo("You are the last human.", playerId);
 
 Logging can be configured from the [LOGDEF](api-custom_lumps-logdef), which allows you to configure the global log level, or log levels specific to log sources.
 
-There are two cvars available which you can use to set a hard default on the log level used.
-Note that these will always overrite the default levels when set.
+### Override cvars
+The cvars below can be used to override the behavior of incoming log messages. This takes priority over configuration from `LOGDEF`.
+- `sv_zh2_overridelogseverity`: Overrides the log severity used serverside.
+- `cl_zh2_overridelogseverity`: Overrides the log severity used clientside.
+- `sv_zh2_overridegloballogseverity`: Overrides the global log severity, which applies to both server and client logs.
 
-**Cvars:**
-- `sv_zh2_overridelogseverity`: Sets the log severity used serverside.
-- `cl_zh2_overridelogseverity`: Sets the log severity used clientside.
-
-In offline games only `cl_zh2_overridelogseverity` will be used.
-
-**Values:**
+**Cvar values:**
 - `0, Unspecified`: The cvar will not be used. The game will instead use the severities configured in `LOGDEF`.
 - `1, Debug and higher`: Log all messages with severity debug and higher. This means every single message is logged.
 - `2, Info and higher`: Log all messages with severity info and higher.
@@ -48,10 +45,5 @@ In offline games only `cl_zh2_overridelogseverity` will be used.
 - `4, Error and higher`: Log all messages with severity error and higher.
 - `5, Log nothing`: Never log any messages.
 
-## Configuring behaviour
+Note: in offline games `sv_zh2_overridelogseverity` will not be used.
 
-Two cvars can be used to configure the logger's behaviour.
-
-**Cvars:**
-- `cl_zh2_offlinedirectlogging`: When enabled, log messages will be send directly rather than following the flow which is used in online games. This makes log messages appear sooner, but this behaviour will be different online.
-- `cl_zh2_usebufferedlogging`: When enabled, logging will use a buffer on the client. This buffer ensures log messages appear in order. Disabling this will make log messages appear sooner, but log messages will appear in reverse order.
