@@ -29,7 +29,7 @@ Note that in Zombie Horde 2, maps are flattened into a single shared resource, s
 - **ZM04**: Croft Manor
   - *Author*: Xsnake
   - *Tracks*
-    - `D_HORROR`: unknown or not yet specified.
+    - `D_HORROR`: 'Trail of Blood (FINAL FANTASY VII)', Nobuo Uematsu
 - **ZM05**: Croft Manor II
   - *Author*: Xsnake
   - *Tracks*
