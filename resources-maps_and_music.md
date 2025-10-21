@@ -149,7 +149,7 @@ Note that in Zombie Horde 2, maps are flattened into a single shared resource, s
     - `D_KOEKJE`: 'Truth Be Known', Atlas Plug
     - `D_WEEGEE`: 'Serious trouble', Mario and Luigi: Partners in time
 - **ZE30**: Laser research lab
-  - *Author*: unknown or not yet specified.
+  - *Author*: Guardsoul
   - *Tracks*
     - `LAM_FINA`: unknown or not yet specified.
 
@@ -165,9 +165,10 @@ Note that in Zombie Horde 2, maps are flattened into a single shared resource, s
     - `NEDM`: 'We Interrupt This Programme (JCA Club Mix)', Coburn
     - `SUICIDE`: 'Lavender Town Theme', Pokémon (Map author manually remixed this track)
 - **ZM14**: Jailbreak part 2
+  - *Author*: Stijfje
   - *Tracks*
     - `D_STIFFZ`: 'Where's the Van', Simon Viklund
-- **ZM18**: Laboratoty A-75
+- **ZM18**: Laboratory A-75
   - *Author*: Blood
   - *Tracks*
     - `D_FLOOD`: 'Suite Autumn', Halo · Martin O'Donnell · Michael Salvatori
