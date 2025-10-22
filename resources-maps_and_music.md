@@ -241,6 +241,17 @@ Note that in Zombie Horde 2, maps are flattened into a single shared resource, s
   - *Author*: Xsnake
   - *Tracks*
     - `D_HORROR`: unknown or not yet specified.
+- **ZM21**: City of the silence
+  - *Author*: Walkerrr
+  - *Tracks*
+    - `D_WCMS`: 'Her Dark Shadow', Sjellos
+    - `D_WCMM`: 'The Poignant', Kammarheit
+- **ZM29**: Napalm in the Morning
+  - *Author*: DrDoctor
+  - *Tracks*
+    - `the_nam`: 'Milton's Death', ShadowMan
+- **ZM32**: The Warehouses
+  - *Author*: Walkerrr
 
 ### Escape
 - **ZE03b**: Caribbean
@@ -256,3 +267,11 @@ Note that in Zombie Horde 2, maps are flattened into a single shared resource, s
   - *Author*: Xsnake
   - *Tracks*
     - `D_CHASE2`: 'Final Fantasy VII OST - Crazy Motorcycle' (specific track unknown, as the actual track is slightly different)
+- **ZE06R**: Military Base Escape
+  - *Author*: Walkerrr
+  - *Tracks*
+    - `D_WMOD`: 'The Descent', Kevin MacLeod
+- **ZE31**: Island Escape
+  - *Author*: Walkerrr
+  - *Tracks*
+    - `D_WENC`: 'Encounter', Metal Gear Solid 1
