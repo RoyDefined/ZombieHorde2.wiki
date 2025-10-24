@@ -237,41 +237,41 @@ Note that in Zombie Horde 2, maps are flattened into a single shared resource, s
 ## Modern (new or remade maps for Zombie Horde 2)
 
 ### Survival
-- **ZM04b**: Croft Manor
+- **ZM04M**: Croft Manor
   - *Author*: Xsnake
   - *Tracks*
     - `D_HORROR`: unknown or not yet specified.
-- **ZM21**: City of the silence
+- **ZM07M**: The Warehouses
+  - *Author*: Walkerrr
+- **ZM08M**: Napalm in the Morning
+  - *Author*: DrDoctor
+  - *Tracks*
+    - `the_nam`: 'Milton's Death', ShadowMan
+- **ZM21M**: City of the silence
   - *Author*: Walkerrr
   - *Tracks*
     - `D_WCMS`: 'Her Dark Shadow', Sjellos
     - `D_WCMM`: 'The Poignant', Kammarheit
-- **ZM29**: Napalm in the Morning
-  - *Author*: DrDoctor
-  - *Tracks*
-    - `the_nam`: 'Milton's Death', ShadowMan
-- **ZM32**: The Warehouses
-  - *Author*: Walkerrr
 
 ### Escape
-- **ZE03b**: Caribbean
+- **ZE03M**: Caribbean
   - *Author*: Xsnake & FusedQyou
   - *Tracks*
     - `D_PIRAT`: 'He's a pirate', Klaus Badelt
     - `D_RCARIB`: 'The Black Pearl', Dave Darell
-- **ZE05b**: Mako Reactor
+- **ZE05M**: Mako Reactor
   - *Author*: Xsnake
   - *Tracks*
     - `D_REACT2`: 'Bombing Mission (FINAL FANTASY VII) (remade)', Nobuo Uematsu
-- **ZE06b**: Midgar Escape pt. 1
+- **ZE06M**: Midgar Escape pt. 1
   - *Author*: Xsnake
   - *Tracks*
     - `D_CHASE2`: 'Final Fantasy VII OST - Crazy Motorcycle' (specific track unknown, as the actual track is slightly different)
-- **ZE06R**: Military Base Escape
-  - *Author*: Walkerrr
-  - *Tracks*
-    - `D_WMOD`: 'The Descent', Kevin MacLeod
-- **ZE31**: Island Escape
+- **ZE07M**: Island Escape
   - *Author*: Walkerrr
   - *Tracks*
     - `D_WENC`: 'Encounter', Metal Gear Solid 1
+- **ZE08M**: Military Base Escape
+  - *Author*: Walkerrr
+  - *Tracks*
+    - `D_WMOD`: 'The Descent', Kevin MacLeod
