@@ -48,3 +48,6 @@ This ensures all advanced features in Zombie Horde 2 are available and your map 
 **CAUTION:** There are two breaking changes that come with migrations. It is possible there are more.
 - Migration changes the behaviour of the [Generic_Ceiling](https://zdoom.org/wiki/Generic_Ceiling) and other crushing action types such as [Ceiling_LowerAndCrush](https://zdoom.org/wiki/Ceiling_LowerAndCrush) to continue lowering when hitting a player. This has a chance of getting players stuck. Make sure your crusher doesn't break, or look into a crusher with a [Crushing mode](https://zdoom.org/wiki/Crushing_mode) which allows you to revert the behaviour back into Hexen mode.
 - Migration might break your ladder when it is a middle texture and your `thrust z` action to move upwards is on a separate linedef. Please try fixing this by moving the action on the actual ladder.
+
+## 7. Mapslot migration
+Please ensure your map occupies an available mapslot which is not used by a previous map. Please also ensure your map uses a mapslot in a reasonable range. Please ensure escape maps use a mapslot formatted with the `ZExx` prefix and survival maps use a mapslot formatted with the `ZMxx` prefix (xx being an available number).
