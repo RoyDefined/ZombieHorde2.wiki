@@ -23,10 +23,18 @@ A handful of tools must be downloaded for you to make a map.
     - Any other script type is unsupported.
     - This script type is used by Zombie Horde 2, and extends the existing ACS language.
     - For more information, see the [BCC wiki](https://github.com/zeta-group/zt-bcc/wiki).
-4. Give your map a lump name.
-    - Generally Zombie Horde maps get prefixed with `ZE` for escape maps, and `ZM` for survival maps. See below for explanation on what game modes the mod implements.
-    - Make sure the lump name does not interfere with existing maps.
-    - Not sure what lump name to give your map, or if the lump is taken? This can always be modified later.
+4. Give your map a lump name. Please read below on how to do this.
+
+## Setting your map's lump name / map slot
+When deciding on your map's mapslot, there are a few things you should take into consideration.
+- Generally Zombie Horde maps get prefixed with `ZExx` for escape maps, and `ZMxx` for survival maps (xx being an available number). See below for explanation on what game modes the mod implements.
+- If your map is not explicitly an escape or survival map, or when the map implements its own gamemode, you want to use a mapslot prefixed with `ZExx`.
+- Your map's mapslot should have the `M` suffix indicating the map is modern and not a legacy map. For example, the map "Death Volcano" exists under `ZE02M` as it is a modern variant of "Paradise Island" under mapslot `ZE02`.
+- Please ensure your map occupies an available mapslot which is not used by a previous map.
+- Please ensure your map uses a mapslot in a reasonable range.
+- Not sure what lump name to give your map, or if the lump is taken? This can always be modified later.
+
+Summary: Use a reasonable mapslot formatted as `ZExxM`, `ZMxxM` or `ZSxxM` (`xx` being the slot number). You can always set a temporary mapslot and decide on this later,
 
 ## Escape vs Survival Maps
 The mod implements two game modes that can be played. The mod does not explicitly require you to use these game modes, and you can implement your own. However, maps are generally expected to use these game modes. This behaviour might change in the future.
