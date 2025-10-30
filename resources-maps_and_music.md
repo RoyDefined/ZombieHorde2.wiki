@@ -156,7 +156,7 @@ Note that in Zombie Horde 2, maps are flattened into a single shared resource, s
 ## Testpack
 
 ### Survival
-- **ZM09**: Abandoned Mines
+- **ZM09**: Abandoned Mines (**NOTE**: this map is not yet implemented)
   - *Author*: IBM5155
   - *Tracks*
     - `IBMSND3`: unknown. Map author also does not know or remember.
@@ -243,7 +243,7 @@ Note that in Zombie Horde 2, maps are flattened into a single shared resource, s
     - `D_HORROR`: unknown or not yet specified.
 - **ZM07M**: The Warehouses
   - *Author*: Walkerrr
-- **ZM08M**: Napalm in the Morning
+- **ZM08M**: Napalm in the Morning (**NOTE**: this map is unfinished)
   - *Author*: DrDoctor
   - *Tracks*
     - `the_nam`: 'Milton's Death', ShadowMan
