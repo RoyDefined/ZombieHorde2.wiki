@@ -83,6 +83,10 @@ The list will document the event key, followed by a list of parameters and their
 - `EVENTINFECTED`: Called when a human player gets infected.
   - `id`: The id of the player that got infected.
   - **NOTE**: This event is not related to zombies infecting humans specifically. This event will be called when a player gets infected regardless of the situation. This includes infection by an admin or infection as you are chosen as one of the initial zombies.
+- `EVENTPLAYERSPECIECHANGED`: Called when a player's specie type changes.
+  - `id`: The id of the player that got cured.
+  - `specie`: The specie the player turns into. This will be either human or zombie.
+  - **NOTE**: This event is not called when a player initially turns human at the start of the round. This event is only called when the player explicitly gets infected (initial/regular) or cured.
 - `EVENTSCRATCHED`: Called when a human player got scratched by a zombie.
   - `attackedId`: The player that got scratched.
   - `attackerId`: The player that scratched.
