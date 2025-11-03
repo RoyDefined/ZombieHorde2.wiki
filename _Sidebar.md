@@ -16,6 +16,9 @@
 - [Initial zombie spawn spots](mechanics-gamemode-initial_zombie_spawn_spots)
 - [Zombie teleport spots](mechanics-gamemode-zombie_teleport_spots)
 
+### Server management
+- [Admin mode](mechanics-gamemode-admin_mode)
+
 # API
 
 ### Core
