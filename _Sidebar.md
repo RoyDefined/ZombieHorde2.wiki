@@ -1,5 +1,5 @@
 # Resources
-- [Build information](resources-build-information)
+- [Build information](resources-build_information)
 - [Prefabs](resources-prefabs)
 - [Maps and music](resources-maps_and_music)
 
