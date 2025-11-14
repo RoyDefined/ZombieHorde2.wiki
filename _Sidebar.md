@@ -23,12 +23,12 @@
 
 ### Core
 - [End game](api-core-endgame)
-- [Eventbus](api-core-eventbus)
 - [Resists](api-core-resists)
 - [Safety](api-core-safety)
 
 ### Library
 - [Logger](api-library-logger)
+- [Eventbus](api-library-eventbus)
 
 ### Custom lumps
 - [LOGDEF](api-custom_lumps-logdef)
