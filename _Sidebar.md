@@ -23,6 +23,8 @@
 
 ### Core
 - [End game](api-core-endgame)
+- [Round](api-core-round)
+- [Music](api-core-music)
 - [Resists](api-core-resists)
 - [Safety](api-core-safety)
 
